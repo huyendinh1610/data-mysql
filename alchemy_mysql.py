@@ -8,7 +8,8 @@ from sqlalchemy import Column, Integer, String, create_engine
     #engine = create_engine("sqlite:///movies.db", echo=True)
 
     #mysql // create connection from 'connection string's
-engine = create_engine("mysql+mysqlconnector://username:password@localhost/uusidb", echo=True)
+engine = create_engine("mysql+mysqlconnector://joulupukki:123456@localhost/dbtest", echo=True)
+#engine = create_engine("mysql+mysqlconnector://username:password@localhost/uusidb", echo=True)
 
 # 2. Määritetään 'model': it/"mallit"
 Base = declarative_base()
